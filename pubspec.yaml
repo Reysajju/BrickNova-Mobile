@@ -1,0 +1,16 @@
+name: block_crush
+description: Block Crush - terracotta brick wall smash game. One Flutter codebase for Android, iOS and Web.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mobile_ads: ^9.0.0
+  shared_preferences: ^2.2.0
+
+flutter:
+  uses-material-design: true
